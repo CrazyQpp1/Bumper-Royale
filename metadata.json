@@ -1,0 +1,6 @@
+{
+  "name": "Bumper Royale",
+  "description": "A 3D bumper car arena game with electric spark collisions, knockouts, live paint customization, and custom .glb car and terrain map slots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
